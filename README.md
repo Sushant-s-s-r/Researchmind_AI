@@ -53,8 +53,6 @@ User Query
 
 | Layer | Technology |
 |---|---|
-| AI Engine | Anthropic Claude API (claude-sonnet-4) |
-| Web Search | web_search_20250305 tool |
 | Frontend | HTML5, CSS3, Vanilla JavaScript |
 | Fonts | Google Fonts (Fraunces, Syne, DM Mono) |
 | Deployment | Static HTML |
